@@ -1,0 +1,6 @@
+# Copy to config.yaml and fill in; config.yaml is git-ignored (*.yaml).
+refresh_delay_seconds: 300
+host: <the DDNS host>
+domain: <your domain>
+password: <your Dynamic DNS Password>
+ip_source: <URL to fetch IP address, or "local">
